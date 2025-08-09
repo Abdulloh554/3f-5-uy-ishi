@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border:none;
+}
+.box{
+    width: 50px;
+    height: 50px;
+    position: relative;
+    background-color: aqua;
+    animation-name: uy-ishi;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+@keyframes uy-ishi {
+    0%{
+        left: 0;
+        top: 0;
+        background-color: aqua;
+    }
+    15%{
+        background-color: red;
+    }
+    25%{
+        top: 0px;
+        left: 200px;
+        background-color: azure;
+    }
+    50%{
+        top: 200px;
+        left: 200px;
+        background-color: black;
+    }
+    75%{
+        top: 200px;
+        left: 0;
+        background-color: rgb(155, 155, 30);
+    }
+    100%{
+        top: 0;
+        left: 0;
+    }
+}
+.div{
+    width: 250px;
+    height: 250px;
+    background-color: blue;
+}
+.div1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
